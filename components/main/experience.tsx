@@ -104,8 +104,8 @@ const experiences: ExperienceEntry[] = [
     },
     highlights: [
       {
-        en: "Fully automated audio editing, cutting outsourcing costs by about KRW 10 million a year",
-        ko: "음원 편집을 전부 자동화해 외주비를 연 약 1,000만 원 줄임",
+        en: "Automated content generation and audio editing, cutting outsourcing costs by about KRW 10 million a year",
+        ko: "콘텐츠 생성과 음원 편집을 자동화해 외주비를 연 약 1,000만 원 줄임",
       },
       {
         en: "Caught 204 defective content items ahead of release with validation logic",
