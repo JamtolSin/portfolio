@@ -51,6 +51,7 @@ const experiences: ExperienceEntry[] = [
     },
     highlights: [],
     tech: [],
+    logoSrc: "/company-logos/blueward.png",
     logoFallback: "BW",
   },
   {
