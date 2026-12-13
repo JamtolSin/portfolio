@@ -6,8 +6,8 @@ export const llmEducationContentPipelineDetail: ProjectDetail = {
     en: "Switched outsourced educational content production to automatic generation with a LangChain and Gemini pipeline. The service reached #2 in the Google Play Education category.",
   },
   summary: {
-    ko: "LLM 기반 콘텐츠 생성 파이프라인 구축으로\n제작 기간 4개월 → 1개월 단축",
-    en: "Built an LLM-driven content generation pipeline\nReduced production lead time from 4 months to 1 month",
+    ko: "LLM 기반 콘텐츠 생성 파이프라인 구축\n교육 콘텐츠 5,000개 이상 자동 생성",
+    en: "Built an LLM-driven content generation pipeline\nAutomatically generated more than 5,000 educational content items",
   },
   highlightMetrics: [
     {
@@ -18,16 +18,6 @@ export const llmEducationContentPipelineDetail: ProjectDetail = {
       label: {
         ko: "자동 생성 콘텐츠",
         en: "Auto-generated content items",
-      },
-    },
-    {
-      value: {
-        ko: "4개월 → 1개월",
-        en: "4 months → 1 month",
-      },
-      label: {
-        ko: "제작 기간",
-        en: "Production lead time",
       },
     },
     {
@@ -55,8 +45,8 @@ export const llmEducationContentPipelineDetail: ProjectDetail = {
           en: "The existing content production process was outsourcing-driven and highly manual. Planners defined the curriculum, external teachers created the questions, and the team manually reviewed and deployed the results.",
         },
         {
-          ko: "콘텐츠 제작과 검수에는 약 4개월이 소요됐고, 외부 교사마다 비용 편차가 커 비용 구조도 불안정했습니다.",
-          en: "Content production and review took roughly four months, and pricing variance between instructors made the cost structure unstable.",
+          ko: "콘텐츠 제작과 검수에 시간이 오래 걸렸고, 외부 교사마다 비용 편차가 커 비용 구조도 불안정했습니다.",
+          en: "Content production and review took a long time, and pricing variance between instructors made the cost structure unstable.",
         },
         {
           ko: "교육과정이 개편되면 기존 문제를 대부분 폐기하고 다시 제작해야 했기 때문에, 새로운 기준에 맞는 콘텐츠를 빠르게 공급하기 어려웠습니다.",
@@ -157,8 +147,8 @@ export const llmEducationContentPipelineDetail: ProjectDetail = {
       },
       paragraphs: [
         {
-          ko: "해당 파이프라인을 통해 교육 콘텐츠 5,000개 이상을 자동 생성했으며, 콘텐츠 제작 기간을 약 4개월에서 1개월로 단축했습니다.",
-          en: "The pipeline automatically generated more than 5,000 educational content items and reduced the production cycle from roughly four months to one month.",
+          ko: "해당 파이프라인을 통해 교육 콘텐츠 5,000개 이상을 자동 생성했습니다.",
+          en: "The pipeline automatically generated more than 5,000 educational content items.",
         },
         {
           ko: "교육과정 개편에 대응할 수 있는 콘텐츠 공급 속도도 크게 높였습니다.",

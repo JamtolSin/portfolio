@@ -138,12 +138,10 @@ const baseProjects: Omit<Project, "id" | "slug" | "detail">[] = [
     achievements: {
       en: [
         "Automatically generated more than 5,000 educational content items",
-        "Reduced production lead time from 4 months to 1 month",
         "Applied to a live service that reached #2 in Google Play Education",
       ],
       ko: [
         "교육 콘텐츠 5,000개 이상 자동 생성",
-        "콘텐츠 제작 기간 4개월에서 1개월로 단축",
         "실서비스 적용 후 Google Play 교육 카테고리 2위 달성",
       ],
     },
