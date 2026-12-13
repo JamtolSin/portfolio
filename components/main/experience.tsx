@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import React, { useState } from "react";
-import { ArrowUpRight, Blocks, BookOpenText, Lightbulb, PenSquare, UsersRound } from "lucide-react";
+import { ArrowUpRight, Blocks, BookOpenText, PenSquare, UsersRound } from "lucide-react";
 import { useTheme } from "@/contexts/theme-context";
 import { activityLinks, companyLinks } from "@/data/links";
 
@@ -478,40 +478,6 @@ export default function Experience() {
               );
             })}
           </div>
-        </div>
-
-        <div
-          className={`mt-12 rounded-[1.5rem] border p-8 ${
-            isDark ? "border-neutral-800 bg-neutral-900/30" : "border-neutral-300 bg-neutral-100"
-          }`}
-        >
-          <h3 className="text-2xl font-bold mb-4" style={{ color: ACCENT_COLOR }}>
-            {isKorean ? "현재 찾고 있는 역할" : "Currently Seeking"}
-          </h3>
-          <div className="grid gap-2 md:grid-cols-3">
-            {["AI/ML Engineer", "LLM Service Engineer", "Data Engineer"].map((role) => (
-              <div
-                key={role}
-                className={`rounded-2xl border px-4 py-3 text-sm font-medium ${
-                  isDark
-                    ? "border-neutral-800 bg-neutral-950 text-neutral-300"
-                    : "border-neutral-300 bg-white text-neutral-700"
-                }`}
-              >
-                <div className="flex items-center justify-center gap-2 text-center">
-                  <Lightbulb className="h-4 w-4 shrink-0" style={{ color: ACCENT_COLOR }} />
-                  <span className="text-[15px] font-semibold tracking-[-0.01em] md:text-base">
-                    {role}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
-          <p className={`mt-5 ${isDark ? "text-neutral-400" : "text-neutral-600"}`}>
-            {isKorean
-              ? "측정 가능한 ROI를 만드는 프로덕션 LLM 애플리케이션과 고도화된 RAG 시스템에 집중하고 있습니다."
-              : "Focused on production-ready LLM applications with measurable ROI and advanced RAG systems."}
-          </p>
         </div>
       </div>
     </section>
