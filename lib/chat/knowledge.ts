@@ -32,7 +32,7 @@ const profileSnippet: KnowledgeSnippet = {
   title: "Candidate Profile",
   source: "data/profile.ts",
   sectionId: "about",
-  tags: ["profile", "education", "language", "target-role", "bio"],
+  tags: ["profile", "education", "language", "role", "bio"],
   content: [
     `Name: ${profileData.name}`,
     `Role: ${profileData.role.en}`,
@@ -42,7 +42,6 @@ const profileSnippet: KnowledgeSnippet = {
     `Languages: ${profileData.languages
       .map((entry) => `${entry.name.en} (${entry.level.en})`)
       .join(", ")}`,
-    `Currently seeking: ${profileData.currentlySeeking.en}.`,
     `Focus: ${profileData.focus.en}.`,
   ].join(" "),
 };

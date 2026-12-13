@@ -22,10 +22,6 @@ export const automatedMp3SplittingListeningAssessmentsDetail: ProjectDetail = {
       value: { ko: "100%", en: "100%" },
       label: { ko: "외주 비용 절감", en: "Outsourcing cost reduction" },
     },
-    {
-      value: { ko: "연 200만 원+", en: "KRW 2M+ / year" },
-      label: { ko: "절감 비용", en: "Annual savings" },
-    },
   ],
   sections: [
     {
@@ -44,8 +40,8 @@ export const automatedMp3SplittingListeningAssessmentsDetail: ProjectDetail = {
           en: "The previous workflow required someone to listen through the file, decide where each question started, and split the audio in an editor. Processing a single file often took more than an hour, and the work was highly repetitive.",
         },
         {
-          ko: "또한 작업자마다 판단 기준이 달라 문항 시작 시점 품질 편차가 발생할 수 있었고, 이 작업을 외주로 처리하면서 연간 약 200만 원 이상의 비용이 지속적으로 발생했습니다.",
-          en: "Different editors could also interpret boundaries differently, which introduced quality variance. Because the task was outsourced, it created a recurring cost of more than KRW 2 million per year.",
+          ko: "또한 작업자마다 판단 기준이 달라 문항 시작 시점 품질 편차가 발생할 수 있었고, 이 작업을 외주로 처리하면서 비용이 계속 발생했습니다.",
+          en: "Different editors could also interpret boundaries differently, which introduced quality variance. Because the task was outsourced, it created a recurring cost.",
         },
       ],
     },

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import React from "react";
 import { useTheme } from "@/contexts/theme-context";
+import { contactLinks } from "@/data/links";
 import { profileData, t } from "@/data/profile";
 
 const HIGHLIGHT_TOKENS = {
@@ -121,6 +122,23 @@ export default function About() {
                 ))}
               </div>
             </div>
+
+            <div>
+              <h3 className={sectionTitleClass}>{isKorean ? "자격" : "Certifications"}</h3>
+              <div className="space-y-3">
+                {profileData.certifications.map((certification) => (
+                  <div
+                    key={certification.name.en}
+                    className={`grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-6 border-b pb-3 ${
+                      isDark ? "border-neutral-900" : "border-neutral-200"
+                    }`}
+                  >
+                    <span className="text-lg">{t(certification.name, isKorean)}</span>
+                    <span className={`text-right ${secondaryTextClass}`}>{certification.date}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
 
           <div className="max-w-[760px]">
@@ -160,13 +178,26 @@ export default function About() {
                   </p>
                 ))}
               </div>
-              <blockquote
-                className={`mt-8 border-l-2 pl-5 text-base italic ${
+              <p
+                className={`mt-8 border-l-2 pl-5 text-base ${
                   isDark ? "border-[#C3E41D]/50 text-neutral-400" : "border-[#A8C51A] text-neutral-600"
                 }`}
               >
-                &ldquo;{t(profileData.quote, isKorean)}&rdquo;
-              </blockquote>
+                {t(profileData.studyLog.label, isKorean)} &rarr;{" "}
+                {profileData.studyLog.links.map((link, index) => (
+                  <React.Fragment key={link.key}>
+                    {index > 0 && " · "}
+                    <a
+                      href={contactLinks[link.key]}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-4 hover:text-[#C3E41D]"
+                    >
+                      {link.label}
+                    </a>
+                  </React.Fragment>
+                ))}
+              </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
