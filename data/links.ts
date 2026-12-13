@@ -2,7 +2,9 @@
 export const contactLinks = {
   email: "mailto:jaehyunkkang15634@gmail.com",
   linkedin: "https://www.linkedin.com/in/%EC%9E%AC%ED%98%84-%EC%8B%A0-b26183272/",
-  github: "https://github.com/HectorSin",
+  github: "https://github.com/JamtolSin",
+  velog: "https://velog.io/@kkang15634",
+  x: "https://x.com/HectorSin446129",
   locationMap: "https://www.google.com/maps/place/South+Korea",
 };
 

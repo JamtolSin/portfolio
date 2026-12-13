@@ -14,6 +14,11 @@ export interface LanguageEntry {
   level: LocalizedText;
 }
 
+export interface CertificationEntry {
+  name: LocalizedText;
+  date: string;
+}
+
 export const profileData = {
   name: "Jaehyun Sin",
   role: {
@@ -50,34 +55,50 @@ export const profileData = {
     },
     {
       name: { ko: "영어", en: "English" },
-      level: { ko: "유창", en: "Fluent" },
+      level: { ko: "OPIc IH", en: "OPIc IH" },
     },
     {
       name: { ko: "스페인어", en: "Spanish" },
       level: { ko: "초급", en: "Beginner" },
     },
   ] as LanguageEntry[],
+  certifications: [
+    {
+      name: { ko: "SAP Certified Joule Studio Developer", en: "SAP Certified Joule Studio Developer" },
+      date: "2026.12",
+    },
+    {
+      name: { ko: "ADsP (데이터분석 준전문가)", en: "ADsP (Advanced Data Analytics Semi-Professional)" },
+      date: "2025.03",
+    },
+  ] as CertificationEntry[],
   bio: [
     {
-      ko: "LLM 기반 AI 시스템과 애플리케이션을 설계하고 운영하는 엔지니어입니다.",
-      en: "I design and operate LLM-based AI systems and applications.",
+      ko: "LLM으로 실제 업무 도구를 만드는 엔지니어입니다.",
+      en: "I build work tools with LLMs.",
     },
     {
-      ko: "multi-LLM orchestration과 RAG 시스템,\n확장 가능한 백엔드 아키텍처를 중심으로 AI 서비스를 구축합니다.",
-      en: "I build AI services around multi-LLM orchestration and RAG systems,\nand scalable backend architecture.",
+      ko: "지금은 블루어드 AX 부문 AI 팀에서 일하고,\n그 전에는 임직원용 RAG 챗봇의 검색기와 평가 파이프라인을 만들었습니다.",
+      en: "I currently work on the AI team in Blueward's AX division.\nBefore that, I built the retriever and evaluation pipeline for an employee-facing RAG chatbot.",
     },
     {
-      ko: "교육과 에너지 스타트업 환경에서 비용 절감과 운영 효율을 만드는 엔드투엔드 AI 솔루션을\n실제 서비스에 배포했습니다.",
-      en: "I shipped end-to-end AI solutions\ninto production for education and energy startups, improving cost efficiency and operations.",
+      ko: "에듀테크 스타트업에서는 교육 콘텐츠 생성과 듣기평가 음원 분할을 자동화했고,\n에너지 스타트업에서는 IoT 센서 데이터 수집 파이프라인을 만들었습니다.",
+      en: "At an edtech startup, I automated educational content generation and listening-test audio splitting.\nAt an energy startup, I built an IoT sensor data collection pipeline.",
     },
     {
-      ko: "LLM 기반 콘텐츠 생성 파이프라인을 구축해\n콘텐츠 제작 기간을 4개월에서 1개월로 단축하고 연간 약 1,000만 원의 외주 비용을 절감했습니다.",
-      en: "I built an LLM-based content generation pipeline,\ncut content production time from 4 months to 1 month and reduced outsourced production costs by about KRW 10 million annually.",
+      ko: "이 자동화로 외주비를 연 약 1,000만 원 줄였습니다.",
+      en: "That automation cut outsourcing costs by about KRW 10 million a year.",
     },
   ] as LocalizedText[],
-  quote: {
-    ko: "최신 AI 연구를 현실 비즈니스 가치로 연결합니다.",
-    en: "Bridging the latest AI research with real business value.",
+  studyLog: {
+    label: {
+      ko: "에이전트 엔지니어링 공부 기록",
+      en: "Notes on agent engineering",
+    },
+    links: [
+      { label: "velog", key: "velog" },
+      { label: "X", key: "x" },
+    ],
   },
   currentlySeeking: {
     ko: "AI/ML 엔지니어, LLM 서비스 엔지니어, 데이터 엔지니어 포지션",

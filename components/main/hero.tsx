@@ -230,8 +230,8 @@ export default function Hero() {
   ], [isKorean]);
 
   const tagline = isKorean
-    ? "AI 서비스 엔지니어 | AI 모델을 비즈니스 임팩트로 전환"
-    : "AI Service Engineer | Transforming AI Models into Business Impact";
+    ? "AI 에이전트·RAG 엔지니어 | 실제 업무에 쓰이는 LLM 서비스를 만듭니다"
+    : "AI Agent & RAG Engineer | Building LLM services people use at work";
   const totalVisitorsLabel = isKorean ? "누적 방문자" : "Total Visitors";
 
   return (

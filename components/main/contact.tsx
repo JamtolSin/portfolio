@@ -112,6 +112,56 @@ export default function Contact() {
               <p className={bodyClassName}>{isKorean ? "코드와 오픈소스 활동" : "Code & open-source work"}</p>
             </a>
 
+            {/* velog */}
+            <a
+              href={contactLinks.velog}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cardClassName}
+            >
+              <div className={iconWrapperClassName}>
+                <svg
+                  className="h-7 w-7"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+                  />
+                </svg>
+              </div>
+              <h3 className="text-xl font-bold mb-2">velog</h3>
+              <p className={bodyClassName}>{isKorean ? "에이전트 엔지니어링 공부 기록" : "Notes on agent engineering"}</p>
+            </a>
+
+            {/* X */}
+            <a
+              href={contactLinks.x}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cardClassName}
+            >
+              <div className={iconWrapperClassName}>
+                <svg
+                  className="h-6 w-6"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+              </div>
+              <h3 className="text-xl font-bold mb-2">X</h3>
+              <p className={bodyClassName}>{isKorean ? "짧은 기술 글" : "Short technical posts"}</p>
+            </a>
+
             {/* Location */}
             <a
               href={contactLinks.locationMap}

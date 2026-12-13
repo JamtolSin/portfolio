@@ -35,32 +35,51 @@ const ACCENT_COLOR = "#C3E41D";
 
 const experiences: ExperienceEntry[] = [
   {
-    company: "제논",
+    company: "블루어드 (Blueward)",
     role: {
-      en: "AI Engineer",
-      ko: "AI Engineer",
+      en: "Senior Associate, AI Team",
+      ko: "AI 팀 선임",
     },
-    period: "2025.04 - Present",
+    period: "2026.11 - Present",
+    type: {
+      en: "AX Division",
+      ko: "AX 부문",
+    },
+    description: {
+      en: "",
+      ko: "",
+    },
+    highlights: [],
+    tech: [],
+    logoFallback: "BW",
+  },
+  {
+    company: "제논 (GenON)",
+    role: {
+      en: "AI Engineer (Contract)",
+      ko: "AI Engineer (계약직)",
+    },
+    period: "2026.04 - 2026.10",
     type: {
       en: "Samsung Card AI Platform Project",
       ko: "삼성카드 AI 플랫폼 구축 사업",
     },
     description: {
-      en: "Developing an enterprise RAG assistant that helps employees find reliable answers from internal knowledge as part of Samsung Card's AI platform project.",
-      ko: "삼성카드 AI 플랫폼 구축 사업에서 사내 지식을 바탕으로 신뢰도 높은 답변을 제공하는 임직원용 RAG 어시스턴트 개발",
+      en: "Built an employee RAG chatbot over internal documents as part of Samsung Card's AI platform project.",
+      ko: "삼성카드 AI 플랫폼 구축 사업에서 사내 문서 기반 임직원용 RAG 챗봇 개발",
     },
     highlights: [
       {
-        en: "Designed an agentic RAG flow covering query generation, document retrieval, evidence selection, and grounded answer generation",
-        ko: "질문 분석부터 검색어 생성, 문서 검색, 근거 선별, 답변 생성까지 이어지는 에이전틱 RAG 흐름 설계 및 개선",
+        en: "Built and tuned the retriever with multi-query generation, parallel search, and document-level RRF",
+        ko: "다중 쿼리·병렬 검색과 문서 단위 RRF로 검색기를 만들고 조정",
       },
       {
-        en: "Built evaluation datasets and an automated scoring workflow to compare retrieval and answer quality across experiments",
-        ko: "검색 및 답변 품질을 실험별로 비교할 수 있도록 평가셋과 자동화된 점수 측정 환경 구축",
+        en: "Built an LLM-as-Judge evaluation pipeline to compare answer quality across retrieval settings and before and after releases",
+        ko: "LLM-as-Judge 평가 파이프라인을 만들어 검색 설정과 배포 전후 응답 품질을 비교",
       },
       {
-        en: "Strengthened production reliability with automated tests, CI quality gates, and fail-safe handling for incomplete or oversized evidence",
-        ko: "자동화 테스트와 CI 품질 검증, 불완전하거나 과도하게 긴 근거에 대한 안전한 예외 처리로 운영 안정성 강화",
+        en: "Added automated tests and CI quality checks, plus exception handling for incomplete or overly long evidence",
+        ko: "자동 테스트와 CI 품질 검사를 붙이고, 근거가 불완전하거나 너무 길 때의 예외 처리를 추가",
       },
     ],
     tech: ["RAG", "LLM Evaluation", "Query Generation"],
@@ -69,10 +88,10 @@ const experiences: ExperienceEntry[] = [
     link: companyLinks["GenON"],
   },
   {
-    company: "FilledU",
+    company: "필드유 (FilledU)",
     role: {
-      en: "AI/Backend Contract Engineer",
-      ko: "AI/백엔드 계약직",
+      en: "AI/BE Engineer Intern",
+      ko: "AI/BE Engineer 인턴",
     },
     period: "2025.03 - 2025.08",
     type: {
@@ -85,12 +104,12 @@ const experiences: ExperienceEntry[] = [
     },
     highlights: [
       {
-        en: "Automated audio editing end-to-end, reducing annual outsourcing costs by KRW 2 million",
-        ko: "음원 편집 전 과정을 자동화해 연간 외주비 200만 원 절감",
+        en: "Fully automated audio editing, cutting outsourcing costs by about KRW 10 million a year",
+        ko: "음원 편집을 전부 자동화해 외주비를 연 약 1,000만 원 줄임",
       },
       {
-        en: "Introduced validation logic that detected and improved 204 defective content items",
-        ko: "검증 로직을 도입해 불량 콘텐츠 204건을 발견하고 개선",
+        en: "Caught 204 defective content items ahead of release with validation logic",
+        ko: "검증 로직으로 불량 콘텐츠 204건을 미리 걸러냄",
       },
       {
         en: "Built a custom problem generation pipeline tailored to the company curriculum with LangChain",
@@ -227,8 +246,8 @@ const activities: ActivityEntry[] = [
       ko: "문화 교류 동아리 운영",
     },
     description: {
-      en: "Led operations that grew a cultural exchange club from 4 to 130 members.",
-      ko: "문화 교류 동아리를 4명에서 130명 규모로 성장시킨 운영 경험",
+      en: "Led operations that grew a cultural exchange club from 8 to 130 members.",
+      ko: "문화 교류 동아리를 8명에서 130명 규모로 성장시킨 운영 경험",
     },
     icon: UsersRound,
     link: activityLinks["Cultural Exchange Leadership"],
@@ -354,10 +373,13 @@ export default function Experience() {
                   </div>
                 </div>
 
+                {t(exp.description, isKorean) && (
                 <p className={`mt-6 max-w-4xl text-lg leading-relaxed ${isDark ? "text-neutral-300" : "text-neutral-700"}`}>
                   {t(exp.description, isKorean)}
                 </p>
+                )}
 
+                {exp.highlights.length > 0 && (
                 <div className="mt-6">
                   <p className={`mb-3 text-xs font-semibold uppercase tracking-[0.18em] ${isDark ? "text-neutral-500" : "text-neutral-600"}`}>
                     {isKorean ? "Key Outcomes" : "Key Outcomes"}
@@ -377,7 +399,9 @@ export default function Experience() {
                     ))}
                   </ul>
                 </div>
+                )}
 
+                {exp.tech.length > 0 && (
                 <div className="mt-6">
                   <p className={`mb-3 text-xs font-semibold uppercase tracking-[0.18em] ${isDark ? "text-neutral-500" : "text-neutral-600"}`}>
                     Tech Stack
@@ -397,6 +421,7 @@ export default function Experience() {
                     ))}
                   </div>
                 </div>
+                )}
               </article>
             ))}
           </div>

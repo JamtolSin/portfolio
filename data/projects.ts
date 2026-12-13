@@ -29,8 +29,8 @@ const baseProjects: Omit<Project, "id" | "slug" | "detail">[] = [
   {
     isFeatured: true,
     title: {
-      en: "Enterprise Agentic RAG Assistant for Samsung Card",
-      ko: "삼성카드 임직원용 Agentic RAG 어시스턴트 구축",
+      en: "Samsung Card Internal RAG Chatbot",
+      ko: "삼성카드 사내 RAG 챗봇",
     },
     featuredSubtitle: {
       en: "An employee-facing knowledge assistant designed around constrained enterprise search",
@@ -41,8 +41,8 @@ const baseProjects: Omit<Project, "id" | "slug" | "detail">[] = [
       ko: "담당 영역",
     },
     featuredResult: {
-      en: "Led the core development scope for the internal employee chatbot",
-      ko: "내부 임직원용 챗봇의 핵심 개발 영역 주도",
+      en: "Built the end-to-end chatbot and agent, with a focus on the retriever",
+      ko: "E2E 챗봇·에이전트 구축, 검색기 개발 주력",
     },
     keyContributions: {
       en: [
@@ -61,18 +61,18 @@ const baseProjects: Omit<Project, "id" | "slug" | "detail">[] = [
       en: "Generalized architecture of the employee RAG assistant",
       ko: "임직원용 RAG 어시스턴트의 일반화된 아키텍처",
     },
-    period: "2026.04 ~ 2026.11",
+    period: "2026.04 ~ 2026.10",
     company: {
       en: "GenON | Samsung Card AI Platform Project",
       ko: "제논 | 삼성카드 AI 플랫폼 구축 프로젝트",
     },
     team: {
-      en: "7 members (primary ownership of the internal employee chatbot, with senior review)",
-      ko: "7명 (선임 검토 아래 내부 임직원용 챗봇 개발 주도)",
+      en: "7 members (4 in AI)",
+      ko: "7명 중 AI 4명",
     },
     description: {
-      en: "Built an Agentic RAG assistant that helps Samsung Card employees retrieve reliable answers from internal consultation knowledge.",
-      ko: "삼성카드 임직원이 사내 상담 지식에서 신뢰도 높은 답변을 찾도록 지원하는 Agentic RAG 어시스턴트를 구축했습니다.",
+      en: "Owned the retriever and evaluation pipeline for a RAG chatbot that helps Samsung Card employees find answers in internal documents.",
+      ko: "삼성카드 임직원이 사내 문서에서 답을 찾는 RAG 챗봇에서 검색기와 평가 파이프라인을 맡았습니다.",
     },
     achievements: {
       en: [
@@ -132,8 +132,8 @@ const baseProjects: Omit<Project, "id" | "slug" | "detail">[] = [
       ko: "6명 (개발 60%, DB 설계 40%, 기획 30%)",
     },
     description: {
-      en: "Replaced an outsourcing-heavy content production workflow with an LLM-based generation pipeline, improving both speed and cost structure.",
-      ko: "외주 중심으로 운영되던 교육 콘텐츠 제작 프로세스를 LLM 기반 자동 생성 파이프라인으로 전환해 제작 속도와 비용 구조를 동시에 개선했습니다.",
+      en: "Switched outsourced educational content production to automatic generation with a LangChain and Gemini pipeline. The service reached #2 in the Google Play Education category.",
+      ko: "외주로 만들던 교육 콘텐츠를 LangChain·Gemini 파이프라인으로 자동 생성하게 바꿨습니다. 이 서비스는 Google Play 교육 카테고리 2위에 올랐습니다.",
     },
     achievements: {
       en: [
