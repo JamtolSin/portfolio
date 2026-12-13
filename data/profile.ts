@@ -22,8 +22,8 @@ export interface CertificationEntry {
 export const profileData = {
   name: "Jaehyun Sin",
   role: {
-    ko: "LLM 기반 시스템 및 프로덕션 수준 AI 애플리케이션을 전문으로 하는 AI 서비스 엔지니어",
-    en: "AI Service Engineer specializing in LLM-based systems and production-ready AI applications.",
+    ko: "AI 에이전트·RAG 엔지니어",
+    en: "AI Agent & RAG Engineer",
   },
   identity: {
     title: {
@@ -99,10 +99,6 @@ export const profileData = {
       { label: "velog", key: "velog" },
       { label: "X", key: "x" },
     ],
-  },
-  currentlySeeking: {
-    ko: "AI/ML 엔지니어, LLM 서비스 엔지니어, 데이터 엔지니어 포지션",
-    en: "AI/ML Engineer, LLM Service Engineer, or Data Engineer positions",
   },
   focus: {
     ko: "측정 가능한 ROI를 만드는 프로덕션 LLM 서비스와 고도화된 RAG 시스템",
